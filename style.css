@@ -1,0 +1,390 @@
+/* ========================================
+   IT 111 Final Project 
+   Topic: Google Forms for Business Data Collection 
+          and Customer Feedback
+   ======================================== */
+
+/* ---- Color Variables ---- */
+:root {
+  --blue: #1a73e8;
+  --blue-light: #e8f0fe;
+  --green: #188038;
+  --green-light: #e6f4ea;
+  --red: #ea4335;
+  --red-light: #fce8e6;
+  --dark: #202124;
+  --gray: #5f6368;
+  --light-gray: #f1f3f4;
+  --border: #dadce0;
+  --white: #ffffff;
+}
+
+/* ---- Reset ---- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--dark);
+  background: var(--white);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Container ---- */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ---- Header ---- */
+header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  padding: 15px 0;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.logo span {
+  color: var(--blue);
+}
+
+/* ---- Navigation ---- */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  padding: 8px 16px;
+  border-radius: 6px;
+  color: var(--gray);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+nav a:hover,
+nav a.active {
+  background: var(--blue-light);
+  color: var(--blue);
+  text-decoration: none;
+}
+
+/* ---- Hero / Banner ---- */
+.hero {
+  background: var(--blue-light);
+  padding: 60px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: var(--dark);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: var(--gray);
+  max-width: 600px;
+  margin: 0 auto 25px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: var(--blue);
+  color: var(--white);
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.btn:hover {
+  background: #1557b0;
+  text-decoration: none;
+}
+
+/* ---- Sections ---- */
+section {
+  padding: 50px 0;
+}
+
+section.alt {
+  background: var(--light-gray);
+}
+
+section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.section-intro {
+  color: var(--gray);
+  margin-bottom: 30px;
+  max-width: 600px;
+}
+
+/* ---- Cards ---- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 25px;
+}
+
+.card h3,
+.card h4 {
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  color: var(--dark);
+}
+
+.card p {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+.card-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
+
+.bg-blue { background: var(--blue-light); color: var(--blue); }
+.bg-green { background: var(--green-light); color: var(--green); }
+.bg-red { background: var(--red-light); color: var(--red); }
+
+/* ---- Steps ---- */
+.steps {
+  list-style: none;
+}
+
+.steps li {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+  align-items: flex-start;
+}
+
+.step-num {
+  width: 36px;
+  height: 36px;
+  background: var(--blue);
+  color: var(--white);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.step-text h4 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.step-text p {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+/* ---- Table ---- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 0.95rem;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  background: var(--blue-light);
+  color: var(--blue);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+tr:hover {
+  background: var(--light-gray);
+}
+
+/* ---- Tips ---- */
+.tip {
+  background: var(--green-light);
+  border: 1px solid #b7e1c5;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 15px;
+}
+
+.tip.warning {
+  background: var(--red-light);
+  border-color: #f5c6c3;
+}
+
+.tip h4 {
+  font-size: 1rem;
+  margin-bottom: 6px;
+}
+
+.tip p,
+.tip ul {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+.tip ul {
+  padding-left: 20px;
+}
+
+/* ---- References ---- */
+.ref-list {
+  list-style: none;
+}
+
+.ref-list li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+.ref-list li:last-child {
+  border-bottom: none;
+}
+
+/* ---- Footer ---- */
+footer {
+  background: var(--dark);
+  color: #aaa;
+  padding: 40px 0 20px;
+  font-size: 0.9rem;
+}
+
+footer h4 {
+  color: var(--white);
+  margin-bottom: 12px;
+  font-size: 1rem;
+}
+
+footer a {
+  color: #aaa;
+}
+
+footer a:hover {
+  color: var(--white);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+/* ---- Utilities ---- */
+.text-center {
+  text-align: center;
+}
+
+.mb-2 {
+  margin-bottom: 15px;
+}
+
+.mt-2 {
+  margin-top: 15px;
+}
+
+.overflow-x {
+  overflow-x: auto;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 768px) {
+  header .container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  table {
+    font-size: 0.85rem;
+  }
+
+  th, td {
+    padding: 10px;
+  }
+}
+
+/* ---- Focus ---- */
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
